@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cookie Guard — Sessions Control</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark"><span>🍪</span></span>
+      Cookie Guard
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#features">Преимущества</a>
+      <a href="#panel">Функционал</a>
+      <a href="#extra">Доп. возможности</a>
+      <a href="#contact" class="nav-cta"><i class="fa-brands fa-telegram"></i> Связаться</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Меню"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <div class="badge"><span class="dot"></span> Полный доступ к авторизованным сеансам (Почты / Кошельки / Игры)</div>
+      <h1 class="hero-title">
+        Cookie Guard<br />
+        <span class="accent">Самое выгодное предложение на рынке за софт подобного уровня</span>
+      </h1>
+      <div class="hero-actions">
+        <a href="https://t.me/stealercookieguard" target="_blank" rel="noopener" class="btn btn-primary">
+          <i class="fa-brands fa-telegram"></i> Связаться в Telegram
+        </a>
+        <a href="#features" class="btn btn-ghost">
+          🧑‍💻 Узнать больше
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-art reveal">
+      <div class="floating-icon fi-1" title="Замок"><i class="fa-solid fa-lock"></i></div>
+      <div class="floating-icon fi-2" title="Череп">💀</div>
+      <div class="floating-icon fi-3" title="Щит"><i class="fa-solid fa-shield-virus"></i></div>
+      <div class="floating-icon fi-4" title="Глаз"><i class="fa-solid fa-eye"></i></div>
+      <div class="cookie" aria-hidden="true">
+        <div class="chip c1"></div>
+        <div class="chip c2"></div>
+        <div class="chip c3"></div>
+        <div class="chip c4"></div>
+        <div class="chip c5"></div>
+        <div class="face">
+          <div class="eye left"></div>
+          <div class="eye right"></div>
+          <div class="mouth"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 class="section-title">Ключевые преимущества</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature reveal">
+        <div class="feature-icon">🔓</div>
+        <h3>Full Access</h3>
+        <p>Получение всех авторизованных сессий пользователя.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon">🫥</div>
+        <h3>0% Detection</h3>
+        <p>В отличие от классических .exe стиллеров, данный метод не детектится антивирусами.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon">🔄</div>
+        <h3>Real-time Update</h3>
+        <p>Автоматическое обновление куков каждые 5–10 секунд.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon">🎛️</div>
+        <h3>Full Control</h3>
+        <p>Собственная панель управления с индивидуальной настройкой под ваши задачи.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon">📲</div>
+        <h3>Alerts</h3>
+        <p>Смс оповещение о новых куках, подключениях, отключениях пользователей в Telegram.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PANEL -->
+<section id="panel">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 class="section-title">Функционал панели</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="feature-icon">📲</div>
+        <h4>TG-Notifications</h4>
+        <p>Мгновенные SMS/уведомления в Telegram о новых поступлениях.</p>
+      </div>
+      <div class="step reveal">
+        <div class="feature-icon">🔄</div>
+        <h4>Управление сессиями</h4>
+        <p>Дистанционное подключение, отключение и ручное обновление данных.</p>
+      </div>
+      <div class="step reveal">
+        <div class="feature-icon">⚙️</div>
+        <h4>Customization</h4>
+        <p>Гибкая настройка параметров под любой вкус.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXTRA -->
+<section id="extra">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 class="section-title">Дополнительные возможности</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-num">01</div>
+        <h4>Проверка балансов</h4>
+        <p>Автоматическая проверка текущих балансов на подключённых аккаунтах.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">02</div>
+        <h4>Анализ имущества</h4>
+        <p>Анализ имущества на игровых и финансовых аккаунтах.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">03</div>
+        <h4>Авто-вывод</h4>
+        <p>Автоматический вывод имущества с аккаунтов.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">04</div>
+        <h4>Авто-чекер</h4>
+        <p>По запросу возможна интеграция авто-чекера.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE + CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-card reveal">
+      <div class="price-block">
+        <div class="price-label">Стоимость</div>
+        <div class="price-value">150$</div>
+      </div>
+      <div class="divider"></div>
+      <div class="tg-row">
+        <i class="fa-brands fa-telegram tg-icon"></i>
+        <a class="tg-link" id="tgLink" href="https://t.me/stealercookieguard" target="_blank" rel="noopener">@stealercookieguard</a>
+        <button class="copy-btn" id="copyBtn" type="button">
+          <i class="fa-regular fa-copy"></i> <span>Скопировать</span>
+        </button>
+      </div>
+      <div>
+        <a href="https://t.me/stealercookieguard" target="_blank" rel="noopener" class="btn btn-primary">
+          <i class="fa-brands fa-telegram"></i> Открыть Telegram
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    © <span id="year"></span> Cookie Guard. Все права защищены.
+  </div>
+</footer>
+
+<div class="toast" id="toast">Скопировано в буфер обмена</div>
+
+<script src="script.js"></script>
+</body>
+</html>
